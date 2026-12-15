@@ -6,8 +6,11 @@ I'm Undergraduate Computer Engineering student with practical experience in full
 
 ### 🚀 Odak Alanlarım & Yetkinlikler
 **Languages**: Python, JavaScript, Java, C, C++, C#, SQL 
+
 **Web & Frameworks**: React, Node.js, Flask, Socket.io, Vite 
+
 **Database & Analytics**: MS SQL Server, MySQL, SQLite, JDBC, Machine Learning, Pandas, NumPy, Jupyter 
+
 **Tools & Methodology**: Linux, Ubuntu, WSL, Vercel, Render, Git, API, NPM, Agile/Sprint, Prompt & AI 
 
 ---
