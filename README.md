@@ -5,7 +5,7 @@ I'm Undergraduate Computer Engineering student with practical experience in full
 
 ---
 
-### 🚀 Odak Alanlarım & Yetkinlikler
+### 🚀 Focus Areas & Skills
 **Languages**: Python, JavaScript, Java, C, C++, C#, SQL 
 
 **Web & Frameworks**: React, Node.js, Flask, Socket.io, Vite 
@@ -30,11 +30,13 @@ Developed user authentication and inventory management modules integrated with J
 
 ### 🚀 MY CERTIFICATIONS
 SQL (Database Management Systems) Certificate                             - BTK ACADEMY
+
 Python Machine Learning Certificate                                       - BTK ACADEMY
+
 Languages: English: B2 (Upper-Intermediate) | German: A2 (Elementary) 
 
 ---
 
-### 🔗 Bağlantılar
+### 🔗 My links
 * **LinkedIn:** [linkedin.com/in/mertmuhammedcapkin](https://www.linkedin.com/in/mertmuhammedcapkin)
 * **GitHub:** [github.com/belkyy](https://github.com/belkyy)
